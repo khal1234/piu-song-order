@@ -3968,7 +3968,7 @@ D27,9,1950,ORIGINAL,PRIME,24,실제
 D27,11,프리덤 다이브,WORLDMUSIC,PHOENIX 2,29,실제
 D27,12,얼티메이텀,WORLDMUSIC,XX,92,실제
 S15,2,더 스트레인저,KPOP,PHOENIX 2,1,추정
-S18,2,더 스트레인저,KPOP,PHOENIX 2,1,추정
+S18,2,더 스트레인저,KPOP,PHOENIX 2,1,실측(화면 판독 — arcade_levelzone_read.csv)
 S20,2,더 스트레인저,KPOP,PHOENIX 2,1,추정
 S22,2,더 스트레인저,KPOP,PHOENIX 2,1,추정
 D10,2,더 스트레인저,KPOP,PHOENIX 2,1,추정
@@ -3976,8 +3976,8 @@ D16,2,더 스트레인저,KPOP,PHOENIX 2,1,추정
 D19,2,더 스트레인저,KPOP,PHOENIX 2,1,추정
 D22,2,더 스트레인저,KPOP,PHOENIX 2,1,추정
 D25,2,더 스트레인저,KPOP,PHOENIX 2,1,추정
-S10,2,네모네모,KPOP,PHOENIX 2,3,추정
-S15,3,네모네모,KPOP,PHOENIX 2,3,추정
+S10,2,네모네모,KPOP,PHOENIX 2,3,실측(화면 판독 — arcade_levelzone_read.csv)
+S15,3,네모네모,KPOP,PHOENIX 2,3,실측(화면 판독 — arcade_levelzone_read.csv)
 S18,3,네모네모,KPOP,PHOENIX 2,3,추정
 S21,2,네모네모,KPOP,PHOENIX 2,3,추정
 D11,2,네모네모,KPOP,PHOENIX 2,3,추정
@@ -3997,8 +3997,8 @@ D11,3,다이 어나더 데이,KPOP,PHOENIX 2,8,추정
 D16,5,다이 어나더 데이,KPOP,PHOENIX 2,8,추정
 D19,4,다이 어나더 데이,KPOP,PHOENIX 2,8,추정
 D23,4,다이 어나더 데이,KPOP,PHOENIX 2,8,추정
-S12,2,메피츠,ORIGINAL,PHOENIX 2,10,추정
-S16,8,메피츠,ORIGINAL,PHOENIX 2,10,추정
+S12,2,메피츠,ORIGINAL,PHOENIX 2,10,실측(화면 판독 — arcade_levelzone_read.csv)
+S16,8,메피츠,ORIGINAL,PHOENIX 2,10,실측(화면 판독 — arcade_levelzone_read.csv)
 S18,11,메피츠,ORIGINAL,PHOENIX 2,10,추정
 S20,12,메피츠,ORIGINAL,PHOENIX 2,10,추정
 S22,5,메피츠,ORIGINAL,PHOENIX 2,10,추정
@@ -4006,8 +4006,8 @@ D15,5,메피츠,ORIGINAL,PHOENIX 2,10,추정
 D18,11,메피츠,ORIGINAL,PHOENIX 2,10,추정
 D21,5,메피츠,ORIGINAL,PHOENIX 2,10,추정
 D24,6,메피츠,ORIGINAL,PHOENIX 2,10,추정
-S13,3,꼬리별,ORIGINAL,PHOENIX 2,12,추정
-S17,13,꼬리별,ORIGINAL,PHOENIX 2,12,추정
+S13,3,꼬리별,ORIGINAL,PHOENIX 2,12,실측(화면 판독 — arcade_levelzone_read.csv)
+S17,13,꼬리별,ORIGINAL,PHOENIX 2,12,실측(화면 판독 — arcade_levelzone_read.csv)
 S20,13,꼬리별,ORIGINAL,PHOENIX 2,12,추정
 S22,6,꼬리별,ORIGINAL,PHOENIX 2,12,추정
 D16,10,꼬리별,ORIGINAL,PHOENIX 2,12,추정
@@ -4022,15 +4022,15 @@ D17,6,유령혈차,ORIGINAL,PHOENIX 2,13,추정
 D20,7,유령혈차,ORIGINAL,PHOENIX 2,13,추정
 D23,7,유령혈차,ORIGINAL,PHOENIX 2,13,추정
 D25,6,유령혈차,ORIGINAL,PHOENIX 2,13,추정
-S12,3,언틸 디파인드,ORIGINAL,PHOENIX 2,15,추정
-S15,15,언틸 디파인드,ORIGINAL,PHOENIX 2,15,추정
+S12,3,언틸 디파인드,ORIGINAL,PHOENIX 2,15,실측(화면 판독 — arcade_levelzone_read.csv)
+S15,15,언틸 디파인드,ORIGINAL,PHOENIX 2,15,실측(화면 판독 — arcade_levelzone_read.csv)
 S19,3,언틸 디파인드,ORIGINAL,PHOENIX 2,15,추정
 S21,11,언틸 디파인드,ORIGINAL,PHOENIX 2,15,추정
 D16,11,언틸 디파인드,ORIGINAL,PHOENIX 2,15,추정
 D21,6,언틸 디파인드,ORIGINAL,PHOENIX 2,15,추정
 D23,8,언틸 디파인드,ORIGINAL,PHOENIX 2,15,추정
-S15,71,피살리스,WORLDMUSIC,PHOENIX 2,21,추정
-S19,99,피살리스,WORLDMUSIC,PHOENIX 2,21,추정
+S15,71,피살리스,WORLDMUSIC,PHOENIX 2,21,실측(화면 판독 — arcade_levelzone_read.csv)
+S19,99,피살리스,WORLDMUSIC,PHOENIX 2,21,실측(화면 판독 — arcade_levelzone_read.csv)
 S22,58,피살리스,WORLDMUSIC,PHOENIX 2,21,추정
 S24,15,피살리스,WORLDMUSIC,PHOENIX 2,21,추정
 D17,67,피살리스,WORLDMUSIC,PHOENIX 2,21,추정
@@ -4038,7 +4038,7 @@ D20,85,피살리스,WORLDMUSIC,PHOENIX 2,21,추정
 D24,65,피살리스,WORLDMUSIC,PHOENIX 2,21,추정
 D26,18,피살리스,WORLDMUSIC,PHOENIX 2,21,추정
 S12,69,L (PIU Edit),WORLDMUSIC,PHOENIX 2,22,추정
-S18,104,L (PIU Edit),WORLDMUSIC,PHOENIX 2,22,추정
+S18,104,L (PIU Edit),WORLDMUSIC,PHOENIX 2,22,실측(화면 판독 — arcade_levelzone_read.csv)
 S22,59,L (PIU Edit),WORLDMUSIC,PHOENIX 2,22,추정
 S24,16,L (PIU Edit),WORLDMUSIC,PHOENIX 2,22,추정
 D19,79,L (PIU Edit),WORLDMUSIC,PHOENIX 2,22,추정
@@ -4051,8 +4051,8 @@ S22,60,베이스라인 하고있니? ㅎ,WORLDMUSIC,PHOENIX 2,23,추정
 D11,35,베이스라인 하고있니? ㅎ,WORLDMUSIC,PHOENIX 2,23,추정
 D20,86,베이스라인 하고있니? ㅎ,WORLDMUSIC,PHOENIX 2,23,추정
 D25,36,베이스라인 하고있니? ㅎ,WORLDMUSIC,PHOENIX 2,23,추정
-S13,63,어썰트 택시,WORLDMUSIC,PHOENIX 2,28,추정
-S15,74,어썰트 택시,WORLDMUSIC,PHOENIX 2,28,추정
+S13,63,어썰트 택시,WORLDMUSIC,PHOENIX 2,28,실측(화면 판독 — arcade_levelzone_read.csv)
+S15,74,어썰트 택시,WORLDMUSIC,PHOENIX 2,28,실측(화면 판독 — arcade_levelzone_read.csv)
 S18,107,어썰트 택시,WORLDMUSIC,PHOENIX 2,28,추정
 S21,89,어썰트 택시,WORLDMUSIC,PHOENIX 2,28,추정
 D14,47,어썰트 택시,WORLDMUSIC,PHOENIX 2,28,추정
